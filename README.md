@@ -1,8 +1,10 @@
 # ImageConvertor
 
-A private, offline image-to-JPEG converter.
+An image-to-JPEG converter that processes your pictures locally. Use the hosted app or download it for offline use.
 
 ![ImageConvertor](docs/screenshots/overview.jpg)
+
+**[Open ImageConvertor online](https://adong.github.io/imageconvertor/)** — image conversion stays in your browser; pictures are not uploaded.
 
 Download the HTML or offline ZIP from [GitHub Releases](https://github.com/adong/imageconvertor/releases). Release assets include SHA-256 checksums.
 
@@ -49,3 +51,5 @@ Pushes to main and pull requests run build integrity checks and browser tests in
 To publish a version, update `package.json` and [CHANGELOG.md](CHANGELOG.md), regenerate `ImageConvertor.html`, commit and push, then push a matching `vX.Y.Z` tag. The workflow tests and packages the HTML and offline ZIP, creates SHA256SUMS.txt, uploads all assets to a draft release and publishes only when those steps succeed. Existing published assets are never replaced.
 
 Run `shasum -a 256 -c SHA256SUMS.txt` beside the downloaded HTML and ZIP to verify them. See [CONTRIBUTING.md](CONTRIBUTING.md) for developer commands.
+
+GitHub Pages deploys the tested standalone app after successful main-branch CI. Pull requests and version tags do not deploy the site. Downloaded HTML remains available for offline use.
