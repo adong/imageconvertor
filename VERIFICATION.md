@@ -17,3 +17,9 @@ The final single-file bundle loaded and converted the sample successfully over a
 Direct file:// opening could not be tested because the browser automation tool prohibits file:// navigation. Test coverage uses representative fixtures, not every encoding variant, device or browser. Camera RAW and PSD remain outside guaranteed coverage. Metadata fidelity, HDR and full color management are not guaranteed.
 
 To repeat the checks: serve this folder locally and open /tests/index.html. Tests contain generated fixtures only; no user photos.
+
+## Automated CI
+
+[GitHub CI run 48015023428](https://github.com/adong/imageconvertor/actions/runs/48015023428) passed on commit `28ed4e24d7f7f5e6008803a3f11296febeca758a` on December 7, 2026 (Pacific time). All 12 Playwright tests passed across Chromium, Firefox and WebKit. Each engine ran the 17-check compatibility harness, standalone-bundle conversion and JPEG download, WebP batch ZIP download with duplicate names and a corrupt file, and mobile-width checks. Downloaded ZIP entries were inspected by these CI tests.
+
+The generated standalone file matched the committed bundle. Script hashes, local documentation links, release packaging and artifact upload passed. This verifies HTTP-based browser execution and downloaded output; direct file:// launching remains untested.
